@@ -48,7 +48,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}svg{display:block}
 </svg>
 <script>{const K='sj-funil-1',P={idade:null,frase:null,mudanca:[],tentou:[],trava:null,jantar:20,cafe:8,altura:null,peso:null,objetivo:null};
 let guardado=null;try{guardado=JSON.parse(sessionStorage.getItem(K))}catch(e){}
-const SJ=window.SJ={s:Object.assign({},P,guardado&&guardado.s),passo:guardado&&guardado.passo||0,checkout:'https://checkout.payt.com.br/fc7aaf3f75c598856ae1109faf06aab1',
+const SJ=window.SJ={s:Object.assign({},P,guardado&&guardado.s),passo:guardado&&guardado.passo||0,checkout:'https://pay.cakto.com.br/6r6xoms_1488552',
 salvar(){const s=Object.assign({},SJ.s);delete s.altura;delete s.peso;delete s.mudanca;delete s.tentou;try{sessionStorage.setItem(K,JSON.stringify({s,passo:0}))}catch(e){}},
 set(k,v){SJ.s[k]=v;SJ.salvar()},
 hora(n){n=((n%24)+24)%24;const h=Math.floor(n),m=Math.round((n-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')},
@@ -2066,7 +2066,7 @@ document.addEventListener('sj:view',e=>{if(e.detail==='pagina')gira()});gira();
 <div class="of-buy">
 <p class="of-preco"><small>R$</small> <span>37,90</span></p>
 <p class="of-vista"><b>Você paga uma vez e o acesso é para sempre.</b><br>Em um ano de uso, dá cerca de 10 centavos por dia. Depois disso, você não paga mais nada.<br>Ou 12x de R$ 3,92 no cartão, com juros. <span class="of-nb">Total: R$ 47,04,</span> <span class="of-nb">R$ 9,14</span> a mais que à vista.</p>
-<a class="sj-btn sj-btn-esc of-btn" id="of-cta" href="https://checkout.payt.com.br/fc7aaf3f75c598856ae1109faf06aab1">Quero o app por R$ 37,90</a>
+<a class="sj-btn sj-btn-esc of-btn" id="of-cta" href="https://pay.cakto.com.br/6r6xoms_1488552">Quero o app por R$ 37,90</a>
 <p class="of-pag"><span><svg aria-hidden="true"><use href="#ic-pix"/></svg>Pix</span><span><svg aria-hidden="true"><use href="#ic-cartao"/></svg>Cartão</span></p>
 <p class="of-lib">O acesso é liberado após a confirmação do pagamento. Você tem 30 dias para testar: não gostou, devolvemos seu dinheiro.</p></div>
 
@@ -2164,7 +2164,7 @@ document.addEventListener('sj:view',()=>{document.getElementById('of-eut').textC
 <details class="faq-i"><summary>Nunca fiz jejum. Consigo começar?<svg class="faq-mais" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20H28"/><path d="M20 12V28"/></svg></summary><div class="faq-r"><p>O app tem orientações para quem está começando. Se você jantou às 20h e tomou café às 8h, já passou 12 horas sem comer. É desse ponto que a gente parte.</p></div></details>
 <details class="faq-i"><summary>E se eu sair da rotina?<svg class="faq-mais" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20H28"/><path d="M20 12V28"/></svg></summary><div class="faq-r"><p>Aniversário, viagem, dia difícil: acontece. Na próxima refeição, você retoma seu horário.</p><p>Não precisa compensar ficando mais tempo sem comer, nem esperar a próxima segunda.</p></div></details>
 <details class="faq-i"><summary>É um app? Como eu recebo?<svg class="faq-mais" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20H28"/><path d="M20 12V28"/></svg></summary><div class="faq-r"><p>Sim, é um app. Seu acesso é liberado após a confirmação do pagamento. Se tiver qualquer dificuldade para entrar, escreva para <a href="mailto:suporte.jejumintermitente@gmail.com">suporte.jejumintermitente<wbr>@gmail.com</a>.</p></div></details>
-<details class="faq-i"><summary>Como sei que não é golpe?<svg class="faq-mais" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20H28"/><path d="M20 12V28"/></svg></summary><div class="faq-r"><p>Você faz bem em perguntar. O pagamento é feito na página da Payt, a plataforma de pagamento. Antes de pagar, confira se o endereço começa com checkout.payt.com.br.</p><p>Você tem 30 dias de garantia e um e-mail para falar com a gente: <a href="mailto:suporte.jejumintermitente@gmail.com">suporte.jejumintermitente<wbr>@gmail.com</a>. Se quiser, escreva antes de comprar.</p></div></details>
+<details class="faq-i"><summary>Como sei que não é golpe?<svg class="faq-mais" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20H28"/><path d="M20 12V28"/></svg></summary><div class="faq-r"><p>Você faz bem em perguntar. O pagamento é feito na página da Cakto, a plataforma de pagamento. Antes de pagar, confira se o endereço começa com pay.cakto.com.br.</p><p>Você tem 30 dias de garantia e um e-mail para falar com a gente: <a href="mailto:suporte.jejumintermitente@gmail.com">suporte.jejumintermitente<wbr>@gmail.com</a>. Se quiser, escreva antes de comprar.</p></div></details>
 <details class="faq-i"><summary>Como posso pagar?<svg class="faq-mais" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 20H28"/><path d="M20 12V28"/></svg></summary><div class="faq-r"><p>R$ 37,90 à vista, no Pix ou no cartão. Ou 12x de R$ 3,92 no cartão, com juros: total de R$ 47,04, ou seja, R$ 9,14 a mais que à vista.</p><p>É um pagamento único. Não tem mensalidade, e o acesso é para sempre.</p></div></details>
 </div></div></section>
 
